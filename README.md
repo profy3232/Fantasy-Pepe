@@ -52,4 +52,4 @@ export default tseslint.config({
   },
 })
 ```
-Bye
+Good-Bye
